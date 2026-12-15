@@ -2,6 +2,9 @@
 
 **KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.22782-b31b1b.svg)](https://arxiv.org/abs/2612.22782)
+[![Paper](https://img.shields.io/badge/Paper-PDF-blue.svg)](https://arxiv.org/pdf/2612.22782)
+
 ![Overview](assets/overview.png)
 
 This is the feature-level research implementation for a Drive-JEPA planner on NAVSIM v1. Training combines continuous safety costs with static near-optimal trajectory targets. Inference takes frozen visual features and ego status and returns one trajectory. No expert bank or safety cache is used at inference.
@@ -63,3 +66,16 @@ The IL coefficient is one. The training loss normalizes inverse trajectory-lengt
 ## Scope and dependencies
 
 The planner follows Drive-JEPA. Evaluation uses NAVSIM v1 and nuPlan map conventions. Training uses pre-scored DriveSTA trajectories. Obtain external assets from their respective providers under their applicable terms. This package contains no raw training scenes. It is a research artifact for offline use. No deployment safety guarantee is implied.
+
+## Citation
+
+If you find our work useful, please consider citing:
+
+```bibtex
+@article{hu2026kkt,
+  title={KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners},
+  author={Hu, Lechen and Chen, Zhengxian and Wang, Maolin and Liang, Zhirong and Zhang, Mingxuan and Li, Jun},
+  journal={arXiv preprint arXiv:2612.22782},
+  year={2026}
+}
+```
